@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JokeRizz</title>
+    <link rel="stylesheet" href="./styles/toggle.css">
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+<h1>JokeRizz</h1>
+<p>Howdy Partner !, Welcome to JokeRizz.</p> 
+
+<div class="card">
+    <%if (locals.rizz) {%>
+        <p> <%= rizz %> </p>
+    <% } %>
+</div>
+
+<div class="nav-section-container fade">
+    <p> Click on the Rizz Button again to refresh </p>
+    <p> You can switch Between Jokes and Rizz Below </p>
+    <div class="nav-button">
+        <a href="/"><button class="joke-btn">Jokes</button></a>
+        <a href="/rizz"><button class="rizz-btn">Rizz</button></a>
+    </div>
+</div>
+
+<script src="./scripts/script.js"></script>
+</body>
+</html>

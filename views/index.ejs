@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JokeRizz</title>
+    <link rel="stylesheet" href="./styles/toggle.css">
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+<h1>JokeRizz</h1>
+<p>Howdy Partner !, Welcome to JokeRizz.</p> 
+
+    <form action="/submit" id="form" class="form" method="POST">
+        <select name="type" class="form-select">
+            <option value="">Select Type of Joke</option>
+            <option value="Any" <%= type === "Any" ? "selected" : "" %>>Random Joke</option>
+            <option value="Programming" <%= type === "Programming" ? "selected" : "" %>>Programming Joke</option>
+            <option value="Miscellaneous" <%= type === "Miscellaneous" ? "selected" : "" %>>Miscellaneous</option>
+            <option value="Dark" <%= type === "Dark" ? "selected" : "" %>>Dark</option>
+            <option value="Spooky" <%= type === "Spooky" ? "selected" : "" %>>Spooky</option>
+            <option value="Christmas" <%= type === "Christmas" ? "selected" : "" %>>Christmas</option>
+        </select>
+
+        <select name="delivery" class="form-select">
+            <option value="">Select Delivery Method</option>
+            <option value="single" <%= deliveryMethod === "single" ? "selected" : "" %>>Single</option>
+            <option value="twopart" <%= deliveryMethod === "twopart" ? "selected" : "" %>>Double</option>
+        </select>
+
+        <button type="submit" class="form-submit">Go</button>
+    </form>
+    
+<%if (locals.error) {%>
+    <div id="error-tag"> <%= error %> </div>
+<% } %>
+
+<div class="card">
+    <%if (locals.joke || locals.setup || locals.delivery) {%>
+        <p> <%= joke %> </p>
+        <p> <%= setup %> </p>
+        <p> <%= delivery %> </p>
+    <% } %>
+</div>
+
+<div class="nav-section-container">
+    <div><p class="fade"> You can switch Between Jokes and Rizz Below </p></div>
+
+    <div class="nav-button">
+        <a href="/"><button class="joke-btn">Jokes</button></a>
+        <a href="/rizz"><button class="rizz-btn">Rizz</button></a>
+    </div>
+</div>
+
+<script src="./scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+*.lcov
+
+# Environment files
+.env
+.env.*.local
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+.tmp/
+.temp/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+
+# VSCode local history extension
+.history/
+
+# Optional: PM2 logs
+.pm2/
+
+# Debug files
+debug.log
+
+# EJS cache (rarely appears)
+*.ejs.cache
+
+# Public uploads (if you add file uploads later)
+public/uploads/
