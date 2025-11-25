@@ -3,7 +3,7 @@ import bodyParser from "body-parser";
 import axios from "axios";
 
 const app = express(); 
-const port = 3000;
+const PORT = process.env.PORT || 3000;
 
 app.use(express.static("public")); 
 app.use(bodyParser.urlencoded({ extended: true }));
@@ -95,6 +95,6 @@ app.post("/submit", async (req, res) => {
     
     
 //STARTING SERVER
-app.listen(port, () => { 
-    console.log(`Server listening on port ${port}`); 
+app.listen(PORT, () => { 
+    console.log(`Server listening on port ${PORT}`); 
 });
